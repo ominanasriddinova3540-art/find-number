@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Son topish o'yini</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Son topish o‘yini</h1>
+
+        <p class="subtitle">
+            Men 1 dan 100 gacha son o‘yladim.
+            Topa olasizmi?
+        </p>
+
+        <div class="game-box">
+
+            <label for="guess">Sizning taxminingiz:</label>
+
+            <div class="input-box">
+                <input type="number" id="guess"
+                    placeholder="1 - 100"
+                    min="1" max="100">
+
+                <button id="checkBtn" onclick="checkGuess()">
+                    Tekshirish
+                </button>
+            </div>
+
+            <h3 id="message">
+                Omad tilayman! Sonni toping.
+            </h3>
+
+            <div class="attempts" id="attemptDots">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <p class="counter">
+                Urinish: <span id="attemptCount">0</span> / 7
+            </p>
+
+            <button class="restart" onclick="restartGame()">
+                Qayta boshlash
+            </button>
+
+            <div class="rules">
+                <h3>Qoidalar</h3>
+                <p>1. Men 1 dan 100 gacha son o‘ylayman.</p>
+                <p>2. Siz uni topish uchun 7 ta urinishga egasiz.</p>
+                <p>3. Har bir urinishdan keyin maslahat beraman.</p>
+                <p>4. 7 ta urinishda topolmasangiz, o‘yin tugaydi.</p>
+            </div>
+
+        </div>
+
+        <footer>© 2026 Son topish o‘yini</footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f2;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 34px;
+    color: #263b3b;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #586565;
+    margin-bottom: 25px;
+}
+
+.game-box {
+    background: white;
+    padding: 25px;
+    border: 2px solid #344f50;
+    border-radius: 18px;
+    box-shadow: 5px 6px 0 #344f50;
+    text-align: left;
+}
+
+label {
+    font-weight: bold;
+    color: #344f50;
+}
+
+.input-box {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+input {
+    width: 65%;
+    padding: 13px;
+    border: 1px solid #ccd5d2;
+    border-radius: 9px;
+    font-size: 16px;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 9px;
+    padding: 12px;
+    font-weight: bold;
+    background: #e7a17d;
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #d48159;
+    transform: scale(1.03);
+}
+
+#checkBtn {
+    flex: 1;
+}
+
+#message {
+    text-align: center;
+    color: #344f50;
+    margin: 25px 0;
+    font-size: 18px;
+}
+
+.attempts {
+    display: flex;
+    justify-content: center;
+    gap: 9px;
+    margin: 20px 0 10px;
+}
+
+.attempts span {
+    width: 17px;
+    height: 17px;
+    background: #e7a17d;
+    border-radius: 50%;
+}
+
+.attempts span.used {
+    background: #344f50;
+}
+
+.counter {
+    text-align: center;
+    color: #344f50;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.restart {
+    display: block;
+    margin: auto;
+    background: white;
+    color: #344f50;
+    border: 2px solid #344f50;
+}
+
+.restart:hover {
+    background: #344f50;
+    color: white;
+}
+
+.rules {
+    margin-top: 30px;
+    line-height: 1.9;
+    color: #52605f;
+    font-size: 14px;
+}
+
+.rules h3 {
+    color: #263b3b;
+    margin-bottom: 8px;
+    font-size: 20px;
+}
+
+footer {
+    margin-top: 30px;
+    color: #52605f;
+    font-size: 14px;
+}
